@@ -1,0 +1,599 @@
+[
+  {
+    "group": "Run code",
+    "job": "A small function that runs when something happens",
+    "aws": [
+      "AWS Lambda"
+    ],
+    "azure": [
+      "Azure Functions"
+    ],
+    "google": [
+      "Cloud Run functions"
+    ],
+    "words": "serverless event trigger lambda"
+  },
+  {
+    "group": "Run code",
+    "job": "A container, without looking after servers",
+    "aws": [
+      "AWS Fargate",
+      "Amazon ECS Express Mode"
+    ],
+    "azure": [
+      "Azure Container Apps"
+    ],
+    "google": [
+      "Cloud Run"
+    ],
+    "words": "docker app website host deploy serverless"
+  },
+  {
+    "group": "Run code",
+    "job": "A whole virtual computer",
+    "aws": [
+      "Amazon EC2"
+    ],
+    "azure": [
+      "Azure Virtual Machines"
+    ],
+    "google": [
+      "Compute Engine"
+    ],
+    "words": "vm server linux windows machine"
+  },
+  {
+    "group": "Run code",
+    "job": "Kubernetes, managed for you",
+    "aws": [
+      "Amazon EKS"
+    ],
+    "azure": [
+      "Azure Kubernetes Service (AKS)"
+    ],
+    "google": [
+      "Google Kubernetes Engine (GKE)"
+    ],
+    "words": "k8s containers cluster"
+  },
+  {
+    "group": "Run code",
+    "job": "A place to keep container images",
+    "aws": [
+      "Amazon ECR"
+    ],
+    "azure": [
+      "Azure Container Registry"
+    ],
+    "google": [
+      "Artifact Registry"
+    ],
+    "words": "docker registry"
+  },
+  {
+    "group": "Run code",
+    "job": "Several steps in order, with retries",
+    "aws": [
+      "AWS Step Functions"
+    ],
+    "azure": [
+      "Azure Logic Apps"
+    ],
+    "google": [
+      "Workflows"
+    ],
+    "words": "workflow orchestration"
+  },
+  {
+    "group": "Run code",
+    "job": "A job at a set time",
+    "aws": [
+      "Amazon EventBridge Scheduler"
+    ],
+    "azure": [
+      "Azure Logic Apps"
+    ],
+    "google": [
+      "Cloud Scheduler"
+    ],
+    "words": "cron schedule timer daily"
+  },
+  {
+    "group": "Store files",
+    "job": "Files, photos, videos and backups",
+    "aws": [
+      "Amazon S3"
+    ],
+    "azure": [
+      "Azure Blob Storage"
+    ],
+    "google": [
+      "Cloud Storage"
+    ],
+    "words": "bucket object upload images"
+  },
+  {
+    "group": "Store files",
+    "job": "A disk for a virtual computer",
+    "aws": [
+      "Amazon EBS"
+    ],
+    "azure": [
+      "Azure Managed Disks"
+    ],
+    "google": [
+      "Google Cloud Hyperdisk"
+    ],
+    "words": "block volume ssd"
+  },
+  {
+    "group": "Store files",
+    "job": "A shared folder for several computers",
+    "aws": [
+      "Amazon EFS"
+    ],
+    "azure": [
+      "Azure Files"
+    ],
+    "google": [
+      "Filestore"
+    ],
+    "words": "nfs network drive"
+  },
+  {
+    "group": "Databases",
+    "job": "Tables and SQL: MySQL or PostgreSQL",
+    "aws": [
+      "Amazon RDS",
+      "Amazon Aurora"
+    ],
+    "azure": [
+      "Azure Database for PostgreSQL",
+      "Azure Database for MySQL"
+    ],
+    "google": [
+      "Cloud SQL"
+    ],
+    "words": "relational sql postgres"
+  },
+  {
+    "group": "Databases",
+    "job": "Flexible records without fixed tables",
+    "aws": [
+      "Amazon DynamoDB"
+    ],
+    "azure": [
+      "Azure Cosmos DB"
+    ],
+    "google": [
+      "Firestore"
+    ],
+    "words": "nosql document json"
+  },
+  {
+    "group": "Databases",
+    "job": "Very fast temporary storage",
+    "aws": [
+      "Amazon ElastiCache"
+    ],
+    "azure": [
+      "Azure Managed Redis"
+    ],
+    "google": [
+      "Memorystore"
+    ],
+    "words": "cache redis valkey memory"
+  },
+  {
+    "group": "Databases",
+    "job": "Reports over huge amounts of data",
+    "aws": [
+      "Amazon Redshift"
+    ],
+    "azure": [
+      "Azure Synapse Analytics"
+    ],
+    "google": [
+      "BigQuery"
+    ],
+    "words": "warehouse analytics sql big data"
+  },
+  {
+    "group": "Databases",
+    "job": "Charts and dashboards",
+    "aws": [
+      "Amazon QuickSight"
+    ],
+    "azure": [
+      "Microsoft Power BI"
+    ],
+    "google": [
+      "Looker"
+    ],
+    "words": "bi graph visual report"
+  },
+  {
+    "group": "Connect",
+    "job": "Send messages between parts of an app",
+    "aws": [
+      "Amazon SQS",
+      "Amazon SNS"
+    ],
+    "azure": [
+      "Azure Service Bus"
+    ],
+    "google": [
+      "Pub/Sub"
+    ],
+    "words": "queue topic event message"
+  },
+  {
+    "group": "Connect",
+    "job": "A steady stream of events",
+    "aws": [
+      "Amazon Kinesis Data Streams"
+    ],
+    "azure": [
+      "Azure Event Hubs"
+    ],
+    "google": [
+      "Pub/Sub"
+    ],
+    "words": "streaming real time iot"
+  },
+  {
+    "group": "Connect",
+    "job": "Start something when another thing changes",
+    "aws": [
+      "Amazon EventBridge"
+    ],
+    "azure": [
+      "Azure Event Grid"
+    ],
+    "google": [
+      "Eventarc"
+    ],
+    "words": "events trigger"
+  },
+  {
+    "group": "Connect",
+    "job": "One front door for your APIs",
+    "aws": [
+      "Amazon API Gateway"
+    ],
+    "azure": [
+      "Azure API Management"
+    ],
+    "google": [
+      "API Gateway",
+      "Apigee"
+    ],
+    "words": "rest limits keys"
+  },
+  {
+    "group": "Connect",
+    "job": "Load a website quickly everywhere",
+    "aws": [
+      "Amazon CloudFront"
+    ],
+    "azure": [
+      "Azure Front Door"
+    ],
+    "google": [
+      "Cloud CDN"
+    ],
+    "words": "cache speed website"
+  },
+  {
+    "group": "Connect",
+    "job": "Domain names",
+    "aws": [
+      "Amazon Route 53"
+    ],
+    "azure": [
+      "Azure DNS"
+    ],
+    "google": [
+      "Cloud DNS"
+    ],
+    "words": "dns website address"
+  },
+  {
+    "group": "Connect",
+    "job": "Share visitors between servers",
+    "aws": [
+      "Elastic Load Balancing"
+    ],
+    "azure": [
+      "Azure Load Balancer",
+      "Azure Application Gateway"
+    ],
+    "google": [
+      "Cloud Load Balancing"
+    ],
+    "words": "traffic balance"
+  },
+  {
+    "group": "Connect",
+    "job": "A private network",
+    "aws": [
+      "Amazon VPC"
+    ],
+    "azure": [
+      "Azure Virtual Network"
+    ],
+    "google": [
+      "Virtual Private Cloud (VPC)"
+    ],
+    "words": "subnet firewall"
+  },
+  {
+    "group": "Security",
+    "job": "Who can do what",
+    "aws": [
+      "AWS IAM"
+    ],
+    "azure": [
+      "Microsoft Entra ID"
+    ],
+    "google": [
+      "Identity and Access Management (IAM)"
+    ],
+    "words": "permission role access identity"
+  },
+  {
+    "group": "Security",
+    "job": "Sign-in for your app's users",
+    "aws": [
+      "Amazon Cognito"
+    ],
+    "azure": [
+      "Microsoft Entra External ID"
+    ],
+    "google": [
+      "Identity Platform"
+    ],
+    "words": "login auth account password"
+  },
+  {
+    "group": "Security",
+    "job": "Keep passwords and API keys safe",
+    "aws": [
+      "AWS Secrets Manager"
+    ],
+    "azure": [
+      "Azure Key Vault"
+    ],
+    "google": [
+      "Secret Manager"
+    ],
+    "words": "token secret key"
+  },
+  {
+    "group": "Security",
+    "job": "Encryption keys",
+    "aws": [
+      "AWS KMS"
+    ],
+    "azure": [
+      "Azure Key Vault"
+    ],
+    "google": [
+      "Cloud KMS"
+    ],
+    "words": "encrypt"
+  },
+  {
+    "group": "Security",
+    "job": "Block attacks on a website",
+    "aws": [
+      "AWS WAF",
+      "AWS Shield"
+    ],
+    "azure": [
+      "Azure Web Application Firewall",
+      "Azure DDoS Protection"
+    ],
+    "google": [
+      "Google Cloud Armor"
+    ],
+    "words": "firewall ddos"
+  },
+  {
+    "group": "Security",
+    "job": "Logs",
+    "aws": [
+      "Amazon CloudWatch Logs"
+    ],
+    "azure": [
+      "Azure Monitor Logs"
+    ],
+    "google": [
+      "Cloud Logging"
+    ],
+    "words": "errors debug"
+  },
+  {
+    "group": "Security",
+    "job": "Alerts when something is slow or broken",
+    "aws": [
+      "Amazon CloudWatch"
+    ],
+    "azure": [
+      "Azure Monitor"
+    ],
+    "google": [
+      "Cloud Monitoring"
+    ],
+    "words": "monitoring metrics health"
+  },
+  {
+    "group": "AI",
+    "job": "Run agents",
+    "aws": [
+      "Amazon Bedrock AgentCore Runtime"
+    ],
+    "azure": [
+      "Microsoft Foundry Agent Service"
+    ],
+    "google": [
+      "Agent runtime"
+    ],
+    "words": "agentic ai agent host"
+  },
+  {
+    "group": "AI",
+    "job": "Choose from many AI models",
+    "aws": [
+      "Amazon Bedrock Model catalog"
+    ],
+    "azure": [
+      "Microsoft Foundry model catalog"
+    ],
+    "google": [
+      "Model garden"
+    ],
+    "words": "llm generative foundation model gpt gemini"
+  },
+  {
+    "group": "AI",
+    "job": "Search your own documents for AI answers",
+    "aws": [
+      "Amazon Bedrock Managed Knowledge Base"
+    ],
+    "azure": [
+      "Azure AI Search"
+    ],
+    "google": [
+      "Agent search"
+    ],
+    "words": "rag retrieval knowledge"
+  },
+  {
+    "group": "AI",
+    "job": "Store and search vectors",
+    "aws": [
+      "Vector engine for Amazon OpenSearch Serverless",
+      "Amazon S3 Vectors"
+    ],
+    "azure": [
+      "Foundry IQ (Azure AI Search)"
+    ],
+    "google": [
+      "Agent retrieval"
+    ],
+    "words": "embedding rag similarity"
+  },
+  {
+    "group": "AI",
+    "job": "Filter harmful prompts and answers",
+    "aws": [
+      "Amazon Bedrock Guardrails"
+    ],
+    "azure": [
+      "Azure AI Content Safety"
+    ],
+    "google": [
+      "Model Armor"
+    ],
+    "words": "guardrails safety injection"
+  },
+  {
+    "group": "AI",
+    "job": "Train and run your own models",
+    "aws": [
+      "Amazon SageMaker AI"
+    ],
+    "azure": [
+      "Azure Machine Learning"
+    ],
+    "google": [
+      "Gemini platform"
+    ],
+    "words": "machine learning ml vertex notebook"
+  },
+  {
+    "group": "AI",
+    "job": "Read text from forms and scans",
+    "aws": [
+      "Amazon Textract"
+    ],
+    "azure": [
+      "Azure AI Document Intelligence"
+    ],
+    "google": [
+      "Document AI"
+    ],
+    "words": "ocr pdf invoice"
+  },
+  {
+    "group": "AI",
+    "job": "Understand pictures",
+    "aws": [
+      "Amazon Rekognition"
+    ],
+    "azure": [
+      "Azure Vision in Foundry Tools"
+    ],
+    "google": [
+      "Vision AI"
+    ],
+    "words": "image photo object"
+  },
+  {
+    "group": "AI",
+    "job": "Speech to text",
+    "aws": [
+      "Amazon Transcribe"
+    ],
+    "azure": [
+      "Azure Speech to Text"
+    ],
+    "google": [
+      "Speech-to-Text"
+    ],
+    "words": "voice audio transcript caption"
+  },
+  {
+    "group": "AI",
+    "job": "Text to speech",
+    "aws": [
+      "Amazon Polly"
+    ],
+    "azure": [
+      "Azure Text to Speech"
+    ],
+    "google": [
+      "Text-to-Speech"
+    ],
+    "words": "voice read aloud"
+  },
+  {
+    "group": "AI",
+    "job": "Translate",
+    "aws": [
+      "Amazon Translate"
+    ],
+    "azure": [
+      "Azure Translator"
+    ],
+    "google": [
+      "Translation AI"
+    ],
+    "words": "language hindi"
+  },
+  {
+    "group": "AI",
+    "job": "Help with writing code",
+    "aws": [
+      "Amazon Q Developer"
+    ],
+    "azure": [
+      "GitHub Copilot"
+    ],
+    "google": [
+      "Gemini Code Assist"
+    ],
+    "words": "coding assistant"
+  }
+]
