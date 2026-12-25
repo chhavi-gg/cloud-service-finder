@@ -1,6 +1,6 @@
 # Cloud Service Finder
 
-![Three columns of services: AWS, Azure and Google Cloud](docs/cover.jpg)
+![You type a need and see the service on AWS, Azure and Google Cloud](docs/cover.jpg)
 
 **[Open the finder](https://chhavi-gg.github.io/cloud-service-finder/)**
 
